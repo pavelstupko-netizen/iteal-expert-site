@@ -1,0 +1,36 @@
+
+html:not(.js) .x-rv{opacity:1!important;transform:none!important}
+body{margin:0;background:#f3f5fd}
+html[lang=en] .cta-row.mx3.mx4.mx4::before{content:"Write to us"!important}
+html[lang=ru] .cta-row.mx3.mx4.mx4::before{content:"Написать"!important}
+.xp-top{background:#ebf4ef;border-bottom:1px solid rgba(67,131,109,.10)}
+.xp-in{max-width:1280px;margin:0 auto;padding:8px 40px;display:flex;justify-content:flex-end;box-sizing:border-box}
+.xp-lang{display:inline-flex;background:rgba(67,131,109,.12);border-radius:999px;padding:3px}
+.xp-lang a{font:500 16px/1 "Gotham Pro","Avenir Next",-apple-system,"Segoe UI",sans-serif;color:#2F5D4E;padding:7px 13px;border-radius:999px;text-decoration:none}
+.xp-lang a.on{background:#fff;color:#152a23}
+.xp-lang a:focus-visible,.xp-nav a:focus-visible,.xp-logo:focus-visible{outline:2px solid #43836d;outline-offset:3px}
+.xp-head{max-width:1280px;margin:0 auto;padding:30px 76px 26px;display:flex;align-items:center;gap:20px 56px;flex-wrap:wrap;box-sizing:border-box}
+.xp-logo img{width:200px;height:auto;display:block}
+.xp-nav{display:flex;gap:14px 44px;flex-wrap:wrap}
+.xp-nav a{font:500 18px/1.2 "Gotham Pro","Avenir Next",-apple-system,"Segoe UI",sans-serif;color:#2F5D4E;text-decoration:none}
+.xp-nav a:hover{color:#152a23}
+.xp-nav a[aria-current=page]{color:#152a23;box-shadow:0 2px 0 rgba(255,212,46,.9)}
+.xp-more{margin:18px 0 0}
+.xp-more a{font-weight:500;color:#2F5D4E}
+.page .disclaimer{max-width:760px}
+.xp-foot{max-width:1280px;margin:0 auto;padding:8px 76px 44px;box-sizing:border-box;display:flex;gap:18px 56px;flex-wrap:wrap;align-items:flex-start;font:400 15px/1.5 "Gotham Pro","Avenir Next",-apple-system,"Segoe UI",sans-serif;color:#4f5f58}
+.xp-foot img{width:120px;height:auto;display:block;margin-bottom:8px}
+.xp-foot b{display:block;font-weight:500;color:#152a23;margin-bottom:4px}
+.xp-foot a{color:#2F5D4E}
+.xp-foot nav a{display:block;margin-bottom:4px}
+.xp-404{max-width:720px;margin:40px auto;padding:40px;background:#fff;border-radius:20px;font:400 18px/1.6 "Gotham Pro","Avenir Next",-apple-system,"Segoe UI",sans-serif;color:#152a23}
+.xp-404 h1{font-size:36px;font-weight:500;margin:0 0 12px}
+.xp-404 a{color:#2F5D4E;font-weight:500;display:block;margin-top:8px}
+@media(max-width:760px){
+ .xp-in{padding:8px 18px}
+ .xp-head{padding:18px 18px 14px;gap:12px 24px}
+ .xp-logo img{width:140px}
+ .xp-nav a{font-size:15px}
+ .xp-nav{gap:8px 22px}
+ .xp-foot{padding:8px 18px 36px}
+}
